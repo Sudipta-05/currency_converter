@@ -4,15 +4,15 @@ A responsive and user-friendly Currency Converter web application built using HT
 
 ## Features
 
-- Currency Conversion:  Convert amounts between multiple international currencies.
-- Live Exchange Rates:  Fetch the latest available exchange rate data using the Currency API.
-- Dynamic Currency Dropdowns:  Select currencies easily from the available options.
-- Country Flags:  Automatically updates country flags based on the selected currencies.
-- Default Currency Selection:  Starts with USD (US Dollar) to INR (Indian Rupee).
-- Input Validation:  Handles empty or invalid amounts by setting the default amount to 1.
-- Instant Conversion:  Displays the converted amount after clicking the Get Exchange Rate button.
-- Responsive Design:  Optimized for mobile phones, tablets, laptops, and desktop screens.
-- Clean User Interface:  Simple layout with a modern color combination and easy navigation.
+- Currency Conversion: Convert amounts between multiple international currencies.
+- Live Exchange Rates: Fetch the latest available exchange rate data using the Currency API.
+- Dynamic Currency Dropdowns: Select currencies easily from the available options.
+- Country Flags: Automatically updates country flags based on the selected currencies.
+- Default Currency Selection: Starts with USD (US Dollar) to INR (Indian Rupee).
+- Input Validation: Handles empty or invalid amounts by setting the default amount to 1.
+- Instant Conversion: Displays the converted amount after clicking the Get Exchange Rate button.
+- Responsive Design: Optimized for mobile phones, tablets, laptops, and desktop screens.
+- Clean User Interface: Simple layout with a modern color combination and easy navigation.
 
 ## Technologies Used
 
@@ -25,13 +25,11 @@ A responsive and user-friendly Currency Converter web application built using HT
 
 ## APIs Used
 
-1. Currency API:
- Used to retrieve exchange rates for different currencies.
+- Currency API: Used to retrieve exchange rates for different currencies.
 
 API Source: https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies
 
-2. Flags API:
- Used to display country flags dynamically according to the selected currency.
+- Flags API: Used to display country flags dynamically according to the selected currency.
 
 API Source: https://flagsapi.com/
 
